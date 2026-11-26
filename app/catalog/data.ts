@@ -6,6 +6,7 @@ import {
   necklaceProducts,
   earringProducts,
   industrialChainProducts,
+  labradoriteProducts
 } from "../product/data";
 
 export type CatalogItem = {

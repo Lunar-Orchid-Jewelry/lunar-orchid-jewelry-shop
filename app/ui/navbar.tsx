@@ -28,7 +28,7 @@ export default function Navbar() {
             </div>
 
             {/* Desktop Nav */}
-            <div className="hidden  lg:flex justify-center text-center space-x-3 w-[80%] h-[60%]">
+            <div className="hidden lg:flex justify-center text-center space-x-3 w-[80%] h-[60%]">
               <Link
                 href="/"
                 className="px-6 py-2 text-center rounded-md text-white text-sm font-cinzel hover:bg-highlight transition-colors" >
@@ -44,17 +44,12 @@ export default function Navbar() {
                 className="px-6 py-2 text-center rounded-md text-white text-sm font-cinzel hover:bg-highlight transition-colors" >
                 Gallery              </Link>
               <Link
-                href="/catalog/necklaces"
+                href="/policies/"
                 className="px-6 py-2 text-center rounded-md text-white text-sm font-cinzel hover:bg-highlight transition-colors" >
                 FAQ
               </Link>
               <Link
-                href="/policies/"
-                className="px-6 py-2 text-center rounded-md text-white text-sm font-cinzel hover:bg-highlight transition-colors" >
-                Contact
-              </Link>
-              <Link
-                href="/catalog/rings"
+                href="/about/"
                 className="px-6 py-2 text-center rounded-md text-white text-sm font-cinzel hover:bg-highlight transition-colors" >
                 About
               </Link>
@@ -91,7 +86,7 @@ export default function Navbar() {
             </div>
 
             {/* Shopping Cart */}
-            <div className="relative cursor-pointer">
+            {/*<div className="relative cursor-pointer">
               <Link href='/cart'>
                 <div>
                   <Image
@@ -105,10 +100,7 @@ export default function Navbar() {
                   </span>
                 </div>
               </Link>
-
-
-
-              </div>
+              </div>*/}
 
 
 

@@ -4,13 +4,13 @@ import Announcement from "./ui/announcement";
 import Header from "./ui/header";
 import Navbar from "./ui/navbar";
 import Collection from "./ui/collection";
-import Highlight from "./ui/highlight";
 import {
   necklacePreview,
   braceletProducts,
   ringPreview,
   industrialChainProducts,
   prideProducts,
+  labradoriteProducts,
 } from "./product/data";
 import Footer, { footerProducts } from "./ui/footer";
 
@@ -39,14 +39,14 @@ export default function Home() {
 
         {/* ARTISAN JEWELRY */}
         <section>
-          <div className="max-w-5xl bg-secondary mx-auto m-8 p-8">
+          <div className="max-w-7xl bg-secondary-50 mx-auto m-8 p-8">
             <div className="flex flex-col md:flex-row items-center p-2 gap-2">
               {/* Title & CTA */}
               <div className="w-full md:w-[55%] text-center px-8 items-center text-white">
                 <h1 className="p-6 font-bad-script text-center justify-center text-2xl lg:text-3xl  mb-6">
                   Artisan Wire Wrapped Labradorite Necklace Pendants                </h1>
                 <h3 className="font-bad-script text-xl text-center mb-4">
-                  <p>All jewelry is handmade</p>
+                  <p>Shop handmade items to support small businesses!</p>
                 </h3>
               </div>
 
@@ -64,7 +64,15 @@ export default function Home() {
           </div>
         </section>
 
-
+        {/* === Labradorites === */}
+        <Collection
+          title="Labradorite Artisan Pendants"
+          button={{
+            text: "Shop All",
+            link: basePath("catalog/all"),
+          }}
+          products={labradoriteProducts}
+        />
 
         {/* === BRACELETS === */}
         <Collection
@@ -115,7 +123,7 @@ export default function Home() {
           products={industrialChainProducts}
         />
 
-        <Highlight
+        <Collection
           title="Pride Collection"
           products={prideProducts}
         />

@@ -977,7 +977,6 @@ export const necklacePreview = productSet([
   "prismatic-tide",
   "rustic-breeze",
   "forest-pearl",
-
 ]);
 
 export const ringPreview = productSet([
@@ -1070,11 +1069,13 @@ export const industrialChainProducts = productSet([
   "bisexual-industrial-chain",
 ]);
 
-export const goddessProducts = productSet([
-  "oceanic-roots",
-  "eternal-current",
-  "goddess-cuff",
-  "silver-spiral-woven-ring",
+export const labradoriteProducts = productSet([
+  "alchemy",
+  "divination",
+  "synergy",
+  "earthbound",
+  "wanderlust",
+  "cauldron"
 ]);
 
 export const nymphProducts = productSet([

@@ -21,7 +21,7 @@ export default function Collection(props: CollectionProps) {
             <p className="text-xl font-cinzel  text-white">{props.title}</p>
         </div>
 
-          <div className="flex mx-auto justify-center gap-6 lg:gap-8">
+          <div className="grid grid-cols-2 lg:flex mx-auto justify-center gap-6 lg:gap-8">
             {Object.entries(props.products).map(([key, item]) => (
               <div
                 key={key}

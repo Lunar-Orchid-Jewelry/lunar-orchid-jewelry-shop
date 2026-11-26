@@ -16,7 +16,7 @@ export const footerProducts = productSet([
   "eternal-current",
 ]);
 // prettier-ignore
-export default function Footer({ products }: FooterProps) {
+export default function Footer() {
   return (
     <>
       <footer className=" bg-secondary text-white p-6 lg:p-8">

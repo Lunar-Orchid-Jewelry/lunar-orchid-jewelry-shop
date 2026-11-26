@@ -1,18 +1,17 @@
-import Footer, { footerProducts } from "./footer";
-import Navbar from "./navbar";
 import Header from "./header";
-import ShopByProduct from "./shop-by-product";
+import Navbar from "./navbar";
 import CatalogBrowser from "./catalog-browser";
 import { CatalogItem } from "../catalog/data";
 import { Product, ProductData, productSet } from "../product/data";
-import Image from "next/image";
-import { basePath } from "../utils";
+import ShopByProduct from "./shop-by-product";
+import Footer, { footerProducts } from "./footer";
 
 /**
  * Convert Product class instances into plain objects so they can be passed
  * from this Server Component into the CatalogBrowser Client Component.
  * (Next.js cannot serialize class instances across the server/client boundary.)
  */
+
 function serializeProducts(
   products: Record<string, Product>,
 ): Record<string, ProductData> {
@@ -35,10 +34,6 @@ function serializeProducts(
   }
   return out;
 }
-
-
-
-
 
 const shopByProductItems = productSet(["forest-pearl", "rainbow-pride-cuff"]);
 
