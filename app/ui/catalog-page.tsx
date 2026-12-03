@@ -61,7 +61,7 @@ export default function CatalogPageContent({ item }: CatalogPageProps) {
         <ShopByProduct products={shopByProductItems} />
 
         {/* === FOOTER === */}
-        <Footer products={footerProducts} />
+        <Footer/>
       </div>
     </>
   );

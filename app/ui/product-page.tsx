@@ -85,7 +85,7 @@ export default function ProductPageContent({ product }: ProductPageProps) {
         <ShopByProduct products={shopByProductItems} />
 
         {/* === FOOTER === */}
-        <Footer products={footerProducts} />
+        <Footer/>
       </div>
     </>
   );

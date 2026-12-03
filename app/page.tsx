@@ -183,9 +183,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        {/* === FOOTER === */}
-        <Footer products={footerProducts} />{" "}
       </div>
     </>
   );
